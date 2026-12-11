@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ashley Duan's student portfolio in Data Science and Distributed Computing.">
+<title>Ashley Duan | Student Portfolio</title>
+<style>
+:root {
+  --bg: #0b1020;
+  --panel: #141d32;
+  --text: #edf2ff;
+  --muted: #aab6cc;
+  --accent: #65e6c2;
+  --blue: #83a8ff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: rgba(11,16,32,.94);
+  border-bottom: 1px solid #26334b;
+}
+.logo { font-size: 20px; font-weight: 800; }
+.logo span { color: var(--accent); }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--accent); }
+.hero {
+  min-height: 520px;
+  padding: 115px 10% 90px;
+  background:
+    radial-gradient(circle at 80% 30%, #203b65 0, transparent 38%),
+    var(--bg);
+}
+.tag {
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 700;
+}
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.12;
+  margin: 22px 0;
+}
+h1 span { color: var(--accent); }
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  font-size: 18px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #0b1020;
+  text-decoration: none;
+  font-weight: 700;
+}
+section { padding: 75px 10%; }
+.section-title { font-size: 32px; margin-bottom: 12px; }
+.subtitle { color: var(--muted); margin-bottom: 35px; }
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.about p { color: var(--muted); }
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 18px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid #26334b;
+  padding: 25px;
+  border-radius: 13px;
+  transition: transform .2s, border-color .2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+.card h3 { margin-top: 0; }
+.card p { color: var(--muted); font-size: 14px; }
+.pill {
+  display: inline-block;
+  color: var(--accent);
+  background: #193a3b;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 3px;
+}
+.contact {
+  text-align: center;
+  background: linear-gradient(120deg,#142747,#172d3b);
+}
+.contact p { color: var(--muted); }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid #26334b;
+  font-size: 13px;
+}
+@media(max-width:700px) {
+  nav { padding: 15px 5%; }
+  nav a { margin-left: 10px; font-size: 12px; }
+  .hero { padding: 85px 7%; }
+  section { padding: 55px 7%; }
+  .about { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Ashley<span>.</span></div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>Hi, I'm <span>Ashley Duan.</span></h1>
+  <p>
+    An undergraduate student interested in Data Science,
+    Big Data Technology, Machine Learning and Distributed Computing.
+    I enjoy turning ideas into practical programming projects.
+  </p>
+  <a class="btn" href="#projects">Explore My Work →</a>
+</header>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <div>
+      <p>
+        I am a Data Science and Big Data Technology student
+        at Xi'an Jiaotong-Liverpool University.
+        My academic interests include data analysis,
+        programming, machine learning and network systems.
+      </p>
+      <p>
+        Through coursework and practical projects,
+        I am developing skills in Python, SQL,
+        distributed systems and data-driven applications.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Academic Interests</h3>
+      <p>Data Science & Big Data</p>
+      <p>Machine Learning & AI</p>
+      <p>Distributed Computing</p>
+      <p>Computer Networks</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="subtitle">Technologies and tools I work with.</p>
+  <div class="skills">
+    <div class="card">
+      <h3>Programming</h3>
+      <span class="pill">Python</span>
+      <span class="pill">SQL</span>
+      <span class="pill">Java</span>
+    </div>
+    <div class="card">
+      <h3>Big Data</h3>
+      <span class="pill">Hadoop</span>
+      <span class="pill">Spark</span>
+      <span class="pill">MapReduce</span>
+    </div>
+    <div class="card">
+      <h3>Data & AI</h3>
+      <span class="pill">Machine Learning</span>
+      <span class="pill">Spark MLlib</span>
+      <span class="pill">Data Analysis</span>
+    </div>
+    <div class="card">
+      <h3>Networking</h3>
+      <span class="pill">TCP / UDP</span>
+      <span class="pill">Wireshark</span>
+      <span class="pill">Socket Programming</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Academic Projects</h2>
+  <p class="subtitle">Selected coursework and practical implementations.</p>
+  <div class="projects">
+    <div class="card">
+      <h3>01. Video Streaming</h3>
+      <p>
+        Implemented TCP and UDP video streaming applications
+        using Python socket programming and analysed
+        network traffic with Wireshark.
+      </p>
+    </div>
+    <div class="card">
+      <h3>02. Python MapReduce</h3>
+      <p>
+        Developed a word-counting application using
+        Map and Reduce functions with Python.
+      </p>
+    </div>
+    <div class="card">
+      <h3>03. Hadoop & Spark</h3>
+      <p>
+        Implemented distributed word counting and
+        compared Hadoop MapReduce with Apache Spark.
+      </p>
+    </div>
+    <div class="card">
+      <h3>04. Spark MLlib</h3>
+      <p>
+        Explored machine learning workflows including
+        data preparation, model training and evaluation
+        using Spark MLlib.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>Thank you for visiting my portfolio.</p>
+  <a class="btn" href="https://github.com/AshleyDuan-06"
+     target="_blank" rel="noopener noreferrer">
+    Visit My GitHub →
+  </a>
+</section>
+
+<footer>
+  © 2026 Ashley Duan | Personal Academic Portfolio
+</footer>
+
+</body>
+</html>
